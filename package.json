@@ -62,6 +62,18 @@
         "label": "Mewysphere One Dark Darker",
         "uiTheme": "vs-dark",
         "path": "./themes/mewysphere-one-dark-darker.json"
+      },
+      {
+        "id": "Mewysphere VSCode Dark",
+        "label": "Mewysphere VSCode Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mewysphere-vscode-dark.json"
+      },
+      {
+        "id": "Mewysphere VSCode Darker",
+        "label": "Mewysphere VSCode Darker",
+        "uiTheme": "vs-dark",
+        "path": "./themes/mewysphere-vscode-darker.json"
       }
     ]
   },
