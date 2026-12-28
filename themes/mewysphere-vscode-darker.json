@@ -1400,7 +1400,8 @@
         "support.function",
         "support.constant.handlebars",
         "source.powershell variable.other.member",
-        "entity.name.operator.custom-literal"
+        "entity.name.operator.custom-literal",
+        "meta.function-call.generic.python"
       ],
       "settings": {
         "foreground": "#DCDCAA"
